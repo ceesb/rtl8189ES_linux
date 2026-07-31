@@ -1,5 +1,10 @@
 config RTL8189FS
-	tristate "Realtek 8189F SDIO WiFi"
-	depends on USB
-	---help---
-	  Help message of RTL8189FS
+	tristate "Realtek RTL8189FTV SDIO wireless support"
+	depends on MMC
+	depends on CFG80211
+	select CRC32
+	help
+	  This is the Realtek full-MAC driver for RTL8188F-family SDIO
+	  devices, including the RTL8189FTV with SDIO ID 024c:f179.
+
+	  The module is named 8189fs.
